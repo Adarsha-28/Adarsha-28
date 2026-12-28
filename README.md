@@ -24,7 +24,7 @@
 
 🏫 Sri Eshwar College of Engineering
 
-📈 CGPA: **8.87**
+📈 CGPA: **8.97**
 
 💻 Passionate Full Stack Developer with strong interest in:
 
